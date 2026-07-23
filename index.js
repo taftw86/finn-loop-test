@@ -1,5 +1,5 @@
-function greet(name) {
-    return `Hello, ${name}!`;
+function greet(name, greeting = 'Hello') {
+    return `${greeting}, ${name}!`;
 }
 
 module.exports = { greet };
